@@ -1,0 +1,24 @@
+# 数据库文件
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/
+
+# OS
+Thumbs.db
+.DS_Store
